@@ -1,4 +1,28 @@
-# Design Pattern Factory — Logistics and GUI Application
+<div align="center">
+
+# 🏭 Factory Method & Abstract Factory
+
+**Logistics (Truck / Ship) and cross-platform UI components (Windows / macOS).**
+
+Assignment 2 · *Software Design Patterns* · Astana IT University
+
+![Java](https://img.shields.io/badge/Java-17%2B-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
+![pattern](https://img.shields.io/badge/pattern-Factory%20Method-8A2BE2?style=for-the-badge)
+![pattern](https://img.shields.io/badge/pattern-Abstract%20Factory-8A2BE2?style=for-the-badge)
+![dependencies](https://img.shields.io/badge/dependencies-none-success?style=for-the-badge)
+
+![report](https://img.shields.io/badge/report-included-red?style=flat-square&logo=readthedocs&logoColor=white) ![Last commit](https://img.shields.io/github/last-commit/adilzhandev/AITU-SDP-A2-Factory?style=flat-square) ![Code size](https://img.shields.io/github/languages/code-size/adilzhandev/AITU-SDP-A2-Factory?style=flat-square)
+
+[Project Purpose](#project-purpose) •
+[Package Structure](#package-structure) •
+[Prerequisites](#prerequisites) •
+[How to Build and Run](#how-to-build-and-run) •
+[Supported Input Values](#supported-input-values) •
+[Sample Run](#sample-run)
+
+</div>
+
+---
 
 ## Project Purpose
 
@@ -96,3 +120,11 @@ Truck delivers building materials to BI Group Astana
 - **Name:** Adilzhan Kuandykov
 - **Group:** SE-2526
 - **Course:** ShP-2216 Software Design Patterns
+
+---
+
+<div align="center">
+
+**[Adilzhan Kuandykov](https://github.com/adilzhandev)** · SE-2526 · Astana IT University
+
+</div>
