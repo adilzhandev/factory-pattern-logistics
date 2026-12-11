@@ -11,7 +11,7 @@ Assignment 2 · *Software Design Patterns* · Astana IT University
 ![pattern](https://img.shields.io/badge/pattern-Abstract%20Factory-8A2BE2?style=for-the-badge)
 ![dependencies](https://img.shields.io/badge/dependencies-none-success?style=for-the-badge)
 
-![report](https://img.shields.io/badge/report-included-red?style=flat-square&logo=readthedocs&logoColor=white) ![Last commit](https://img.shields.io/github/last-commit/adilzhandev/AITU-SDP-A2-Factory?style=flat-square) ![Code size](https://img.shields.io/github/languages/code-size/adilzhandev/AITU-SDP-A2-Factory?style=flat-square)
+![report](https://img.shields.io/badge/report-included-red?style=flat-square&logo=readthedocs&logoColor=white) ![Last commit](https://img.shields.io/github/last-commit/adilzhandev/factory-pattern-logistics?style=flat-square) ![Code size](https://img.shields.io/github/languages/code-size/adilzhandev/factory-pattern-logistics?style=flat-square)
 
 [Project Purpose](#project-purpose) •
 [Package Structure](#package-structure) •
