@@ -115,16 +115,8 @@ Producing Windows checkbox
 Truck delivers building materials to BI Group Astana
 ```
 
-## Author
+## 👤 Author
 
-- **Name:** Adilzhan Kuandykov
-- **Group:** SE-2526
-- **Course:** ShP-2216 Software Design Patterns
+<img src="https://github.com/adilzhandev.png" width="40" align="left">
 
----
-
-<div align="center">
-
-**[Adilzhan Kuandykov](https://github.com/adilzhandev)** · SE-2526 · Astana IT University
-
-</div>
+**[Adilzhan Kuandykov](https://github.com/adilzhandev)** · Astana IT University
